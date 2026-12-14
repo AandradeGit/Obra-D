@@ -1,0 +1,9 @@
+[
+ {
+  "id": "fontana",
+  "nome": "Reserva Fontana - Petrolina (interseções e nota de serviço)",
+  "arquivo": "dados/fontana.dat",
+  "fuso": 24,
+  "hem": "S"
+ }
+]
