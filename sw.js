@@ -1,4 +1,4 @@
-const C='obra3d-rev20';
+const C='obra3d-rev21';
 const PRE=['./','index.html','manifest.webmanifest','icon-192.png','icon-512.png'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(C).then(c=>c.addAll(PRE)));self.skipWaiting();});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==C&&x!=='obra3d-dados').map(x=>caches.delete(x)))));self.clients.claim();});
